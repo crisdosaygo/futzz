@@ -1,0 +1,674 @@
+
+> futzz@1.0.0 test /home/cris/futzz
+> clear && node -r esm tests/run.js
+
+[H[2J[3Jdeclaration of independence [
+  '9.87 : 27913.79',
+  '10.42 : 21241.19',
+  '10.44 : 18506.01',
+  '10.45 : 17600.52',
+  '10.39 : 16103.55'
+]
+down and out [
+  '14.50 : 892432.59',
+  '15.02 : 759456.86',
+  '15.13 : 704234.54',
+  '15.15 : 665783.49',
+  '15.15 : 637787.28'
+]
+terminator 2 [
+  '14.55 : 561282.80',
+  '14.68 : 510476.43',
+  '14.73 : 485087.33',
+  '14.73 : 465519.51',
+  '14.71 : 448489.69'
+]
+tao te ching - chinese [ '12.66 : 151720.87', '12.83 : 123761.18', '12.80 : 114287.70' ]
+wiki - tao te ching - chinese [ '11.13 : 83661.00', '11.90 : 58190.79', '11.84 : 52112.67' ]
+wiki - tao te ching - english [ '11.65 : 47003.51', '11.59 : 42114.46' ]
+haruki murakami - chinese [ '11.29 : 83396.57', '11.90 : 58153.89', '11.83 : 52998.37' ]
+haruki murakami - english [ '12.70 : 116908.62', '12.65 : 103253.20' ]
+{
+  "words": "terminator 2",
+  "results": [
+    [
+      "query",
+      1
+    ],
+    [
+      "terminator 2",
+      0.00004148290364564997
+    ]
+  ]
+}
+{ score: 10 }
+
+{
+  "words": "judgement day",
+  "results": [
+    [
+      "query",
+      1
+    ],
+    [
+      "declaration of independence",
+      0.0005574450457860162
+    ],
+    [
+      "terminator 2",
+      0.00003049334188937741
+    ],
+    [
+      "down and out",
+      0.00001979422917658342
+    ]
+  ]
+}
+{ score: 18 }
+
+{
+  "words": "john connor",
+  "results": [
+    [
+      "query",
+      1
+    ],
+    [
+      "terminator 2",
+      0.00007985864061426624
+    ]
+  ]
+}
+{ score: 10 }
+
+{
+  "words": "john connor's mother's name",
+  "results": [
+    [
+      "query",
+      1.3866666666666667
+    ],
+    [
+      "terminator 2",
+      0.00013652204035852873
+    ],
+    [
+      "down and out",
+      0.00002420461471662997
+    ]
+  ]
+}
+{ score: 15 }
+
+{
+  "words": "Whuffie book",
+  "results": [
+    [
+      "query",
+      1
+    ],
+    [
+      "down and out",
+      0.00010327124980104208
+    ],
+    [
+      "terminator 2",
+      0.0000652682939561156
+    ]
+  ]
+}
+{ score: 15 }
+
+{
+  "words": "Keep a moving Dan",
+  "results": [
+    [
+      "query",
+      1
+    ],
+    [
+      "wiki - tao te ching - english",
+      0.0002895322707384057
+    ],
+    [
+      "down and out",
+      0.0002543304315906811
+    ],
+    [
+      "terminator 2",
+      0.0002010183876044961
+    ],
+    [
+      "haruki murakami - english",
+      0.00008994676572359535
+    ]
+  ]
+}
+{ score: 19.618 }
+
+{
+  "words": "Declaration of Independence",
+  "results": [
+    [
+      "query",
+      1
+    ],
+    [
+      "declaration of independence",
+      0.0020344930842027607
+    ],
+    [
+      "wiki - tao te ching - english",
+      0.0003504459678271507
+    ],
+    [
+      "down and out",
+      0.00029294888535070395
+    ],
+    [
+      "tao te ching - chinese",
+      0.00006155010353722573
+    ],
+    [
+      "terminator 2",
+      0.00004040502929371004
+    ]
+  ]
+}
+{ score: 17.618 }
+
+{
+  "words": "life liberty and the pursuit of happiness",
+  "results": [
+    [
+      "query",
+      1
+    ],
+    [
+      "declaration of independence",
+      0.003831687595934203
+    ],
+    [
+      "down and out",
+      0.00027245957940005285
+    ],
+    [
+      "terminator 2",
+      0.00014141760252798512
+    ],
+    [
+      "tao te ching - chinese",
+      0.00006155010353722573
+    ]
+  ]
+}
+{ score: 19.618 }
+
+{
+  "words": "hasta la vista baby",
+  "results": [
+    [
+      "query",
+      0.9999999999999999
+    ],
+    [
+      "haruki murakami - chinese",
+      0.00022746409813635812
+    ],
+    [
+      "terminator 2",
+      0.00009962399873775702
+    ],
+    [
+      "down and out",
+      0.000016926785322626844
+    ]
+  ]
+}
+{ score: 18 }
+
+{
+  "words": "baby",
+  "results": [
+    [
+      "query",
+      1
+    ],
+    [
+      "haruki murakami - chinese",
+      0.00022218074741358696
+    ],
+    [
+      "terminator 2",
+      0.000021725872707031586
+    ],
+    [
+      "down and out",
+      0.000014855726260197691
+    ]
+  ]
+}
+{ score: 18 }
+
+{
+  "words": "legislature of the united states",
+  "results": [
+    [
+      "query",
+      0.9999999999999999
+    ],
+    [
+      "declaration of independence",
+      0.0011989509179467968
+    ],
+    [
+      "tao te ching - chinese",
+      0.0001510771205997348
+    ],
+    [
+      "down and out",
+      0.00005513645977622327
+    ]
+  ]
+}
+{ score: 18 }
+
+{
+  "words": "of free men and government, all the world's peoples",
+  "results": [
+    [
+      "query",
+      1
+    ],
+    [
+      "declaration of independence",
+      0.006919284035944015
+    ],
+    [
+      "wiki - tao te ching - english",
+      0.0005984003442218941
+    ],
+    [
+      "wiki - tao te ching - chinese",
+      0.0004293249448223918
+    ],
+    [
+      "haruki murakami - english",
+      0.000405686695697319
+    ],
+    [
+      "down and out",
+      0.0002819882310007684
+    ],
+    [
+      "terminator 2",
+      0.0001367970940111765
+    ],
+    [
+      "haruki murakami - chinese",
+      0.00010632379213437168
+    ]
+  ]
+}
+{ score: 13.617999999999999 }
+
+{
+  "words": "haruki murakami",
+  "results": [
+    [
+      "query",
+      1
+    ],
+    [
+      "haruki murakami - english",
+      0.0006140875431928179
+    ]
+  ]
+}
+{ score: 10 }
+
+{
+  "words": "挪威的森林",
+  "results": [
+    [
+      "query",
+      1
+    ],
+    [
+      "haruki murakami - chinese",
+      0.0018282124099350098
+    ]
+  ]
+}
+{ score: 10 }
+
+{
+  "words": "tao te ching",
+  "results": [
+    [
+      "query",
+      1
+    ],
+    [
+      "wiki - tao te ching - english",
+      0.0008427962921180447
+    ]
+  ]
+}
+{ score: 10 }
+
+{
+  "words": "道的方式",
+  "results": [
+    [
+      "query",
+      1
+    ],
+    [
+      "wiki - tao te ching - chinese",
+      0.002023868514467321
+    ],
+    [
+      "haruki murakami - chinese",
+      0.0002898855544548869
+    ]
+  ]
+}
+{ score: 15 }
+
+{
+  "words": "the way amazing",
+  "results": [
+    [
+      "query",
+      1
+    ],
+    [
+      "declaration of independence",
+      0.0025308170078022587
+    ],
+    [
+      "wiki - tao te ching - english",
+      0.0007202277383993839
+    ],
+    [
+      "down and out",
+      0.00019369682904495151
+    ],
+    [
+      "tao te ching - chinese",
+      0.00006155010353722573
+    ],
+    [
+      "terminator 2",
+      0.000037527894836645505
+    ]
+  ]
+}
+{ score: 17.618 }
+
+{
+  "words": "在國王的宇宙中，無路可走的路是未知的",
+  "results": [
+    [
+      "query",
+      0.9999999999999998
+    ],
+    [
+      "wiki - tao te ching - chinese",
+      0.04052036001853975
+    ],
+    [
+      "haruki murakami - chinese",
+      0.027551126121215838
+    ],
+    [
+      "tao te ching - chinese",
+      0.004433930307859804
+    ]
+  ]
+}
+{ score: 8 }
+
+{
+  "words": "the way",
+  "results": [
+    [
+      "query",
+      1
+    ],
+    [
+      "haruki murakami - english",
+      0.00012126707425110565
+    ],
+    [
+      "down and out",
+      0.000019904616345860526
+    ]
+  ]
+}
+{ score: 15 }
+
+{
+  "words": "都在天堂之下",
+  "results": [
+    [
+      "query",
+      0.9999999999999999
+    ],
+    [
+      "haruki murakami - chinese",
+      0.0031506383895969605
+    ],
+    [
+      "tao te ching - chinese",
+      0.0011162687566608478
+    ],
+    [
+      "wiki - tao te ching - chinese",
+      0.0010539682903910508
+    ]
+  ]
+}
+{ score: 18 }
+
+{
+  "words": "Midori",
+  "results": [
+    [
+      "query",
+      0.9999999999999999
+    ],
+    [
+      "declaration of independence",
+      0.0037962255117033874
+    ],
+    [
+      "haruki murakami - chinese",
+      0.00039210428182310267
+    ],
+    [
+      "haruki murakami - english",
+      0.00016076868444596672
+    ],
+    [
+      "down and out",
+      0.00015243821960739232
+    ],
+    [
+      "terminator 2",
+      0.00009782115344892706
+    ]
+  ]
+}
+{ score: 17.618 }
+
+{
+  "words": "famous Kobe writer",
+  "results": [
+    [
+      "query",
+      0.9999999999999999
+    ],
+    [
+      "haruki murakami - english",
+      0.00057793028834402
+    ],
+    [
+      "wiki - tao te ching - english",
+      0.00018920580861832458
+    ],
+    [
+      "down and out",
+      0.0000972539341512651
+    ],
+    [
+      "terminator 2",
+      0.00004348197069240346
+    ]
+  ]
+}
+{ score: 19.618 }
+
+{
+  "words": "神戶著名作家",
+  "results": [
+    [
+      "query",
+      0.9999999999999999
+    ],
+    [
+      "haruki murakami - chinese",
+      0.0004266908004773838
+    ]
+  ]
+}
+{ score: 10 }
+
+{
+  "words": "lao zi",
+  "results": [
+    [
+      "query",
+      1
+    ],
+    [
+      "wiki - tao te ching - chinese",
+      0.0003924454255580084
+    ]
+  ]
+}
+{ score: 10 }
+
+{
+  "words": "老子",
+  "results": [
+    [
+      "query",
+      1
+    ],
+    [
+      "wiki - tao te ching - chinese",
+      0.017578656067164054
+    ]
+  ]
+}
+{ score: 0 }
+
+{
+  "words": "the tao",
+  "results": [
+    [
+      "query",
+      1
+    ],
+    [
+      "wiki - tao te ching - english",
+      0.0005790645414768114
+    ],
+    [
+      "tao te ching - chinese",
+      0.00012130930952610909
+    ]
+  ]
+}
+{ score: 5 }
+
+{
+  "words": "the warring states period",
+  "results": [
+    [
+      "query",
+      1
+    ],
+    [
+      "terminator 2",
+      0.00011987217609694404
+    ],
+    [
+      "down and out",
+      0.00011499446317490608
+    ]
+  ]
+}
+{ score: 5 }
+
+{
+  "words": "classical chinese history texts",
+  "results": [
+    [
+      "query",
+      1
+    ],
+    [
+      "wiki - tao te ching - english",
+      0.0009614651443877477
+    ],
+    [
+      "haruki murakami - english",
+      0.00012239902080783354
+    ],
+    [
+      "tao te ching - chinese",
+      0.00006350466362373487
+    ],
+    [
+      "down and out",
+      0.00003662386279545954
+    ]
+  ]
+}
+{ score: 9.618 }
+
+{
+  "words": "the art of war",
+  "results": [
+    [
+      "query",
+      1
+    ],
+    [
+      "declaration of independence",
+      0.00039965030598226555
+    ],
+    [
+      "haruki murakami - english",
+      0.0001529987760097919
+    ],
+    [
+      "tao te ching - chinese",
+      0.00009154149845248336
+    ],
+    [
+      "down and out",
+      0.00008309080455856291
+    ],
+    [
+      "terminator 2",
+      0.000050340108459498594
+    ]
+  ]
+}
+{ score: 17.618 }
+
+{ totalScore: 390.56199999999995 }
