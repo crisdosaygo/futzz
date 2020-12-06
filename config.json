@@ -4,8 +4,8 @@
   "minAddAllLength": 3,
   "prune": true,
   "useQ": true,
-  "extend": false,
-  "countAll": true,
-  "addAllAsFactors": true,
+  "extend": true,
+  "countAll": false,
+  "addAllAsFactors": false,
   "minCount": 3
 }
