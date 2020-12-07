@@ -1,10 +1,10 @@
 {
   "minIteration": 3,
-  "maxWordLength": 118,
+  "maxWordLength": 140,
   "minAddAllLength": 3,
+  "mainFactor": false,
   "prune": true,
   "useQ": false,
-  "mainFactor": false,
   "extend": true,
   "countAll": true,
   "addAllAsFactors": false,
