@@ -1,6 +1,6 @@
 {
-  "minIteration": 3,
-  "maxWordLength": 83,
+  "minIteration": 5,
+  "maxWordLength": 31,
   "minAddAllLength": 3,
   "mainFactor": true,
   "prune": true,
