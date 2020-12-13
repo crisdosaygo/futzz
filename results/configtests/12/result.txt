@@ -1,0 +1,961 @@
+
+> futzz@1.0.0 test /home/cris/futzz
+> clear && node --max-old-space-size=40000 -r esm tests/run.js "ufo" "auto" "nolimit" "no" "no-progress" "/home/cris/futzz/results/configtests/12"
+
+[H[2J[3J/home/cris/futzz/results/configtests/12
+{
+  minIteration: 5,
+  maxWordLength: 31,
+  minAddAllLength: 3,
+  mainFactor: true,
+  prune: true,
+  useQ: false,
+  extend: true,
+  countAll: true,
+  addAllAsFactors: false,
+  addAllAsFactorsIntervention: true,
+  minCount: 1
+}
+107620
+Auto mode
+Indexing documents...
+Done!
+Indexing created 7300965 factors
+Running queries...
+Running query set 1 of 7 with 57 queries...
+Grep failed Error: Command failed: grep -R -l -i "chemopercpetion" /home/cris/futzz/demo/data/ufo/* chemopercpetion /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "anodye.*aguilla.*turncoat" /home/cris/futzz/demo/data/ufo/* anodye.*aguilla.*turncoat /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "topcat.*specialist.*minataur" /home/cris/futzz/demo/data/ufo/* topcat.*specialist.*minataur /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "tophat.*anaheim.*jumpsuit" /home/cris/futzz/demo/data/ufo/* tophat.*anaheim.*jumpsuit /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "candid.*serenade.*photography" /home/cris/futzz/demo/data/ufo/* candid.*serenade.*photography /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "specialise.*armadillo.*hairpiece" /home/cris/futzz/demo/data/ufo/* specialise.*armadillo.*hairpiece /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "doctor.*phd.*thesis" /home/cris/futzz/demo/data/ufo/* doctor.*phd.*thesis /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "matriculation.*of.*1.*million.*students" /home/cris/futzz/demo/data/ufo/* matriculation.*of.*1.*million.*students /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "the.*chinese.*sichuan.*restaurant.*of.*the.*year" /home/cris/futzz/demo/data/ufo/* the.*chinese.*sichuan.*restaurant.*of.*the.*year /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "machining.*tool.*lathe" /home/cris/futzz/demo/data/ufo/* machining.*tool.*lathe /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "hacksaw" /home/cris/futzz/demo/data/ufo/* hacksaw /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "carbon.*rope" /home/cris/futzz/demo/data/ufo/* carbon.*rope /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "ibm.*integrated.*circuit" /home/cris/futzz/demo/data/ufo/* ibm.*integrated.*circuit /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "linen.*and.*bedding" /home/cris/futzz/demo/data/ufo/* linen.*and.*bedding /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "accountant.*supply.*warehouse" /home/cris/futzz/demo/data/ufo/* accountant.*supply.*warehouse /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "actuarial.*studies.*on.*the.*rhine" /home/cris/futzz/demo/data/ufo/* actuarial.*studies.*on.*the.*rhine /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "the.*germanic.*people" /home/cris/futzz/demo/data/ufo/* the.*germanic.*people /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "history.*of.*the.*french.*english.*wars" /home/cris/futzz/demo/data/ufo/* history.*of.*the.*french.*english.*wars /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "charlemagne.*beheaded" /home/cris/futzz/demo/data/ufo/* charlemagne.*beheaded /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "joan.*of.*arc.*still.*alive.*shock" /home/cris/futzz/demo/data/ufo/* joan.*of.*arc.*still.*alive.*shock /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "william.*gibson.*assassinated" /home/cris/futzz/demo/data/ufo/* william.*gibson.*assassinated /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "1984.*george.*orwell" /home/cris/futzz/demo/data/ufo/* 1984.*george.*orwell /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "palindromous" /home/cris/futzz/demo/data/ufo/* palindromous /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "perplexing.*synchronicities" /home/cris/futzz/demo/data/ufo/* perplexing.*synchronicities /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "serendipitous.*coincidences" /home/cris/futzz/demo/data/ufo/* serendipitous.*coincidences /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "unbelievable.*facts" /home/cris/futzz/demo/data/ufo/* unbelievable.*facts /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "courteous.*broadway.*actors" /home/cris/futzz/demo/data/ufo/* courteous.*broadway.*actors /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "the.*academy.*awards" /home/cris/futzz/demo/data/ufo/* the.*academy.*awards /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "won.*an.*emmy" /home/cris/futzz/demo/data/ufo/* won.*an.*emmy /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "lizette.*smithsorn" /home/cris/futzz/demo/data/ufo/* lizette.*smithsorn /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "charlize.*theron" /home/cris/futzz/demo/data/ufo/* charlize.*theron /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "bob.*marley" /home/cris/futzz/demo/data/ufo/* bob.*marley /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "and.*the.*wailers" /home/cris/futzz/demo/data/ufo/* and.*the.*wailers /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "or.*is.*it.*the.*whalers" /home/cris/futzz/demo/data/ufo/* or.*is.*it.*the.*whalers /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "the.*japanese.*penitentiary.*system.*at.*the.*turn.*of.*the.*first.*millenium" /home/cris/futzz/demo/data/ufo/* the.*japanese.*penitentiary.*system.*at.*the.*turn.*of.*the.*first.*millenium /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "fine.*japanese.*cuisie.*in.*aseda" /home/cris/futzz/demo/data/ufo/* fine.*japanese.*cuisie.*in.*aseda /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "highline" /home/cris/futzz/demo/data/ufo/* highline /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "highrise" /home/cris/futzz/demo/data/ufo/* highrise /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "the.*aia.*building" /home/cris/futzz/demo/data/ufo/* the.*aia.*building /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "keanu.*reeves" /home/cris/futzz/demo/data/ufo/* keanu.*reeves /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "ycombinator" /home/cris/futzz/demo/data/ufo/* ycombinator /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "forgotten.*generation" /home/cris/futzz/demo/data/ufo/* forgotten.*generation /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "the.*youth.*and.*children.*of.*hong.*kong" /home/cris/futzz/demo/data/ufo/* the.*youth.*and.*children.*of.*hong.*kong /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "those.*poor.*peoples" /home/cris/futzz/demo/data/ufo/* those.*poor.*peoples /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "indigenous.*natives" /home/cris/futzz/demo/data/ufo/* indigenous.*natives /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "time.*apocalypse" /home/cris/futzz/demo/data/ufo/* time.*apocalypse /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "time.*after.*death" /home/cris/futzz/demo/data/ufo/* time.*after.*death /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "time.*unending" /home/cris/futzz/demo/data/ufo/* time.*unending /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "rhododendrum" /home/cris/futzz/demo/data/ufo/* rhododendrum /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "lattice.*cryptography" /home/cris/futzz/demo/data/ufo/* lattice.*cryptography /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Running query set 2 of 7 with 22 queries...
+Running query set 3 of 7 with 34 queries...
+Grep failed Error: Command failed: grep -R -l -i "video.*of.*alien" /home/cris/futzz/demo/data/ufo/* video.*of.*alien /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "chronovisor" /home/cris/futzz/demo/data/ufo/* chronovisor /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "genetic.*farmer.*races" /home/cris/futzz/demo/data/ufo/* genetic.*farmer.*races /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Running query set 4 of 7 with 12 queries...
+Grep failed Error: Command failed: grep -R -l -i "sensitive.*compartmentalized.*information" /home/cris/futzz/demo/data/ufo/* sensitive.*compartmentalized.*information /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "special.*compartmentalized.*intelligence" /home/cris/futzz/demo/data/ufo/* special.*compartmentalized.*intelligence /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "stanford.*research.*institute" /home/cris/futzz/demo/data/ufo/* stanford.*research.*institute /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "alien.*genetic.*program" /home/cris/futzz/demo/data/ufo/* alien.*genetic.*program /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "blackbudget" /home/cris/futzz/demo/data/ufo/* blackbudget /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "project.*looking.*glass" /home/cris/futzz/demo/data/ufo/* project.*looking.*glass /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "project.*center.*lane" /home/cris/futzz/demo/data/ufo/* project.*center.*lane /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Running query set 6 of 7 with 16 queries...
+Running query set 7 of 7 with 34 queries...
+Grep failed Error: Command failed: grep -R -l -i "russel.*targ" /home/cris/futzz/demo/data/ufo/* russel.*targ /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "stanford.*research.*institute" /home/cris/futzz/demo/data/ufo/* stanford.*research.*institute /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+Grep failed Error: Command failed: grep -R -l -i "pine.*gap.*australia" /home/cris/futzz/demo/data/ufo/* pine.*gap.*australia /home/cris/futzz/demo/data/ufo/*
+This probably means there were no files greppable with this query
+{
+  "precision": [
+    99.96187571483036,
+    40.35087719298245,
+    7.259953161592506,
+    99.53051643192488,
+    5.232558139534884,
+    99.56331877729258,
+    94.5054945054945,
+    94.11764705882352,
+    11.29032258064516,
+    0.7428040854224698,
+    93.54838709677419,
+    93.13725490196079,
+    10.81081081081081,
+    96.66666666666667,
+    92.47311827956989,
+    1.6587677725118484,
+    89.43661971830986,
+    95.65217391304348,
+    2.7052238805970146,
+    2.322040350209364,
+    15.09433962264151,
+    93.13725490196079,
+    99.69788519637463,
+    99.24242424242425,
+    99.51923076923077,
+    3.6036036036036037,
+    76.40449438202246,
+    99.64285714285714,
+    99.77973568281938,
+    0.09832841691248771,
+    2.4390243902439024,
+    11.11111111111111,
+    0.5544005544005544,
+    96.72131147540983,
+    8.108108108108109,
+    0.18050541516245489,
+    99.65034965034964,
+    0.16597510373443983,
+    99.74358974358975,
+    98.62909367859864,
+    99.81684981684981,
+    99.91055456171736,
+    99.54086317722681,
+    99.11797133406836,
+    99.96187571483036,
+    1.675977653631285,
+    96.484375,
+    99.48141745894556,
+    47.5,
+    99.93112947658402,
+    55.62913907284768,
+    99.77973568281938,
+    98.66666666666667,
+    96.15384615384616,
+    83.87096774193549,
+    99.74358974358975,
+    76.36363636363637,
+    68.42105263157895,
+    98.62909367859864,
+    99.81684981684981,
+    0.16597510373443983,
+    97.05882352941177,
+    96.42857142857143,
+    97.51552795031056,
+    86,
+    92.3076923076923,
+    95.58823529411765,
+    99.60629921259843,
+    94.36619718309859,
+    5.6000000000000005,
+    99.08256880733946,
+    99.42857142857143,
+    13.88888888888889,
+    95.45454545454545,
+    97.5,
+    8.571428571428571,
+    0.33222591362126247,
+    1.0869565217391304,
+    1.1494252873563218,
+    92.85714285714286,
+    0.904977375565611,
+    97.92746113989638,
+    93.33333333333333
+  ],
+  "recall": [
+    92.8141592920354,
+    85.18518518518519,
+    54.385964912280706,
+    82.17054263565892,
+    94.73684210526315,
+    86.69201520912547,
+    66.66666666666666,
+    45.714285714285715,
+    28.000000000000004,
+    88.88888888888889,
+    51.78571428571429,
+    65.51724137931035,
+    57.14285714285714,
+    74.35897435897436,
+    66.15384615384615,
+    87.5,
+    68.27956989247312,
+    62.857142857142854,
+    96.66666666666667,
+    98.38709677419355,
+    21.62162162162162,
+    65.51724137931035,
+    90.1639344262295,
+    85.06493506493507,
+    91.5929203539823,
+    80,
+    80,
+    90.14539579967689,
+    15.905898876404494,
+    50,
+    66.66666666666666,
+    75,
+    88.88888888888889,
+    80.82191780821918,
+    85.71428571428571,
+    50,
+    79.16666666666666,
+    80,
+    88.20861678004536,
+    70.03785830178475,
+    75.38035961272476,
+    72.11103938024533,
+    74.70709855272226,
+    70.62058130400628,
+    92.8141592920354,
+    75,
+    66.66666666666666,
+    78.45944103612815,
+    61.29032258064516,
+    86.57517899761336,
+    80,
+    15.905898876404494,
+    72.54901960784314,
+    82.23684210526315,
+    92.85714285714286,
+    88.20861678004536,
+    77.77777777777779,
+    80,
+    70.03785830178475,
+    75.38035961272476,
+    80,
+    64.70588235294117,
+    79.41176470588235,
+    86.74033149171271,
+    74.13793103448276,
+    28.57142857142857,
+    88.31521739130434,
+    78.08641975308642,
+    81.31067961165049,
+    87.5,
+    85.71428571428571,
+    93.04812834224599,
+    55.55555555555556,
+    51.85185185185185,
+    82.97872340425532,
+    75,
+    50,
+    50,
+    50,
+    72.22222222222221,
+    66.66666666666666,
+    62.37623762376238,
+    90.32258064516128
+  ],
+  "groups": [
+    {
+      "name": "!unrelated_terms",
+      "AvgPrecision": "36.5510",
+      "AvgRecall": "61.9762",
+      "Record": [
+        [
+          "halloween party",
+          0.8403361344537815,
+          50
+        ],
+        [
+          "Tom Hanks",
+          1.8115942028985508,
+          83.33333333333334
+        ],
+        [
+          "skyline",
+          92.3076923076923,
+          75
+        ],
+        [
+          "native americans",
+          2.1505376344086025,
+          50
+        ],
+        [
+          "time before time",
+          2.7027027027027026,
+          25
+        ],
+        [
+          "universal law",
+          71.42857142857143,
+          62.5
+        ],
+        [
+          "cannon",
+          84.61538461538461,
+          88
+        ]
+      ]
+    },
+    {
+      "name": "_concepts",
+      "AvgPrecision": "28.2270",
+      "AvgRecall": "27.2548",
+      "Record": [
+        [
+          "john f kennedy",
+          "the assassinated american president",
+          7.246376811594203,
+          19.230769230769234
+        ],
+        [
+          "john f kennedy",
+          "the grassy knoll sniper shot",
+          1.8779342723004695,
+          15.384615384615385
+        ],
+        [
+          "nasa shuttle",
+          "reusable space vehicle system",
+          21.478382147838214,
+          44.76744186046512
+        ],
+        [
+          "uri gagarin",
+          "first human in space",
+          6.976744186046512,
+          9.67741935483871
+        ],
+        [
+          "luna",
+          "another name for the moon",
+          28.57142857142857,
+          1.680672268907563
+        ],
+        [
+          "cia",
+          "spooks and spycraft",
+          60.4,
+          46.001523229246
+        ],
+        [
+          "nsa",
+          "signals and geeks",
+          50,
+          11.72161172161172
+        ],
+        [
+          "dia",
+          "planners and pen pushers",
+          67.6829268292683,
+          9.928443649373882
+        ],
+        [
+          "oni",
+          "the no hat office",
+          47.36371760500447,
+          58.43439911797134
+        ],
+        [
+          "osi",
+          "project paperclip ahahaha",
+          58.048780487804876,
+          10.927456382001836
+        ],
+        [
+          "deviant",
+          "all spies",
+          0.7352941176470588,
+          14.285714285714285
+        ],
+        [
+          "the adversary",
+          "an AI that seeks to take over the galaxy or the universe",
+          4.489795918367347,
+          41.509433962264154
+        ],
+        [
+          "reptilian",
+          "the secret rules of the planet",
+          3.050397877984085,
+          76.66666666666667
+        ],
+        [
+          "alien-human hybrid",
+          "the real purpose of aliens and the alien agenda",
+          11.11111111111111,
+          8.536585365853659
+        ],
+        [
+          "roswell crash",
+          "us government alien coverup",
+          3.9525691699604746,
+          41.66666666666667
+        ],
+        [
+          "anunaki",
+          "original creators of the human race",
+          71.42857142857143,
+          6.944444444444445
+        ],
+        [
+          "president einsenhower",
+          "the creator of majestic 12",
+          70.9090909090909,
+          3.79746835443038
+        ],
+        [
+          "president roosevelt",
+          "teddy president",
+          1.446193109315185,
+          94.44444444444444
+        ],
+        [
+          "marilyn monroe",
+          "famous person who was an alien",
+          17.313432835820898,
+          28.57142857142857
+        ],
+        [
+          "valiant thor",
+          "alien who worked for us government",
+          47.13804713804714,
+          15.765765765765765
+        ],
+        [
+          "area 51",
+          "us military installation housing aliens and crashed disc debris",
+          18.345323741007196,
+          31.67701863354037
+        ],
+        [
+          "money and trade",
+          "why is there secrecy around aliens",
+          21.428571428571427,
+          7.984790874524715
+        ]
+      ]
+    },
+    {
+      "name": "general_terms",
+      "AvgPrecision": "58.6976",
+      "AvgRecall": "70.6639",
+      "Record": [
+        [
+          "UFO",
+          99.96187571483036,
+          92.8141592920354
+        ],
+        [
+          "antigravity",
+          40.35087719298245,
+          85.18518518518519
+        ],
+        [
+          "disc craft",
+          7.259953161592506,
+          54.385964912280706
+        ],
+        [
+          "spaceship",
+          99.53051643192488,
+          82.17054263565892
+        ],
+        [
+          "nasa shuttle",
+          5.232558139534884,
+          94.73684210526315
+        ],
+        [
+          "satellite",
+          99.56331877729258,
+          86.69201520912547
+        ],
+        [
+          "alien beings",
+          94.5054945054945,
+          66.66666666666666
+        ],
+        [
+          "grey alien",
+          94.11764705882352,
+          45.714285714285715
+        ],
+        [
+          "tall white",
+          11.29032258064516,
+          28.000000000000004
+        ],
+        [
+          "nordic alien",
+          0.7428040854224698,
+          88.88888888888889
+        ],
+        [
+          "alien race",
+          93.54838709677419,
+          51.78571428571429
+        ],
+        [
+          "alien abduction",
+          93.13725490196079,
+          65.51724137931035
+        ],
+        [
+          "insectoid",
+          10.81081081081081,
+          57.14285714285714
+        ],
+        [
+          "reptilian",
+          96.66666666666667,
+          74.35897435897436
+        ],
+        [
+          "underground base",
+          92.47311827956989,
+          66.15384615384615
+        ],
+        [
+          "radar data",
+          1.6587677725118484,
+          87.5
+        ],
+        [
+          "ufo crash",
+          89.43661971830986,
+          68.27956989247312
+        ],
+        [
+          "crashed disc",
+          95.65217391304348,
+          62.857142857142854
+        ],
+        [
+          "photograph of alien",
+          2.7052238805970146,
+          96.66666666666667
+        ],
+        [
+          "photograph of ufo",
+          2.322040350209364,
+          98.38709677419355
+        ],
+        [
+          "video of ufo",
+          15.09433962264151,
+          21.62162162162162
+        ],
+        [
+          "alien abduction",
+          93.13725490196079,
+          65.51724137931035
+        ],
+        [
+          "abductee",
+          99.69788519637463,
+          90.1639344262295
+        ],
+        [
+          "contactee",
+          99.24242424242425,
+          85.06493506493507
+        ],
+        [
+          "psychic",
+          99.51923076923077,
+          91.5929203539823
+        ],
+        [
+          "remote viewer",
+          3.6036036036036037,
+          80
+        ],
+        [
+          "telepathy",
+          76.40449438202246,
+          80
+        ],
+        [
+          "extraterrestrial",
+          99.64285714285714,
+          90.14539579967689
+        ],
+        [
+          "ET",
+          99.77973568281938,
+          15.905898876404494
+        ],
+        [
+          "age regression",
+          0.09832841691248771,
+          50
+        ],
+        [
+          "alien-human hybrid",
+          2.4390243902439024,
+          66.66666666666666
+        ]
+      ]
+    },
+    {
+      "name": "long_terms",
+      "AvgPrecision": "23.3351",
+      "AvgRecall": "76.0850",
+      "Record": [
+        [
+          "special access program",
+          11.11111111111111,
+          75
+        ],
+        [
+          "the office of the president",
+          0.5544005544005544,
+          88.88888888888889
+        ],
+        [
+          "department of defense",
+          96.72131147540983,
+          80.82191780821918
+        ],
+        [
+          "extraterrestrial biological entity",
+          8.108108108108109,
+          85.71428571428571
+        ],
+        [
+          "unacknowledged program",
+          0.18050541516245489,
+          50
+        ]
+      ]
+    },
+    {
+      "name": "short_terms",
+      "AvgPrecision": "81.0637",
+      "AvgRecall": "72.9340",
+      "Record": [
+        [
+          "mj-12",
+          99.65034965034964,
+          79.16666666666666
+        ],
+        [
+          "noaa",
+          0.16597510373443983,
+          80
+        ],
+        [
+          "nasa",
+          99.74358974358975,
+          88.20861678004536
+        ],
+        [
+          "cia",
+          98.62909367859864,
+          70.03785830178475
+        ],
+        [
+          "nsa",
+          99.81684981684981,
+          75.38035961272476
+        ],
+        [
+          "dia",
+          99.91055456171736,
+          72.11103938024533
+        ],
+        [
+          "osi",
+          99.54086317722681,
+          74.70709855272226
+        ],
+        [
+          "oni",
+          99.11797133406836,
+          70.62058130400628
+        ],
+        [
+          "ufo",
+          99.96187571483036,
+          92.8141592920354
+        ],
+        [
+          "flir",
+          1.675977653631285,
+          75
+        ],
+        [
+          "sap",
+          96.484375,
+          66.66666666666666
+        ],
+        [
+          "sci",
+          99.48141745894556,
+          78.45944103612815
+        ],
+        [
+          "sri",
+          47.5,
+          61.29032258064516
+        ],
+        [
+          "sai",
+          99.93112947658402,
+          86.57517899761336
+        ],
+        [
+          "dod",
+          55.62913907284768,
+          80
+        ],
+        [
+          "ET",
+          99.77973568281938,
+          15.905898876404494
+        ]
+      ]
+    },
+    {
+      "name": "specifc_entities",
+      "AvgPrecision": "70.5749",
+      "AvgRecall": "73.3408",
+      "Record": [
+        [
+          "majestic 12",
+          98.66666666666667,
+          72.54901960784314
+        ],
+        [
+          "maryland",
+          96.15384615384616,
+          82.23684210526315
+        ],
+        [
+          "bob lazar",
+          83.87096774193549,
+          92.85714285714286
+        ],
+        [
+          "NASA",
+          99.74358974358975,
+          88.20861678004536
+        ],
+        [
+          "Central Intelligence Agency",
+          76.36363636363637,
+          77.77777777777779
+        ],
+        [
+          "National Security Agency",
+          68.42105263157895,
+          80
+        ],
+        [
+          "CIA",
+          98.62909367859864,
+          70.03785830178475
+        ],
+        [
+          "NSA",
+          99.81684981684981,
+          75.38035961272476
+        ],
+        [
+          "NOAA",
+          0.16597510373443983,
+          80
+        ],
+        [
+          "Denver, Colorado",
+          97.05882352941177,
+          64.70588235294117
+        ],
+        [
+          "Nellis AFB",
+          96.42857142857143,
+          79.41176470588235
+        ],
+        [
+          "Area 51",
+          97.51552795031056,
+          86.74033149171271
+        ],
+        [
+          "Nevada Test Site",
+          86,
+          74.13793103448276
+        ],
+        [
+          "Groom Lake, Nevada",
+          92.3076923076923,
+          28.57142857142857
+        ],
+        [
+          "New Mexico",
+          95.58823529411765,
+          88.31521739130434
+        ],
+        [
+          "Roswell",
+          99.60629921259843,
+          78.08641975308642
+        ],
+        [
+          "New York",
+          94.36619718309859,
+          81.31067961165049
+        ],
+        [
+          "Sydney Australia",
+          5.6000000000000005,
+          87.5
+        ],
+        [
+          "Washington DC",
+          99.08256880733946,
+          85.71428571428571
+        ],
+        [
+          "Australia",
+          99.42857142857143,
+          93.04812834224599
+        ],
+        [
+          "president roosevelt",
+          13.88888888888889,
+          55.55555555555556
+        ],
+        [
+          "president eisenhower",
+          95.45454545454545,
+          51.85185185185185
+        ],
+        [
+          "president kennedy",
+          97.5,
+          82.97872340425532
+        ],
+        [
+          "hal puthoff",
+          8.571428571428571,
+          75
+        ],
+        [
+          "science applications international",
+          0.33222591362126247,
+          50
+        ],
+        [
+          "lockheed skunkworks",
+          1.0869565217391304,
+          50
+        ],
+        [
+          "skunkworks",
+          1.1494252873563218,
+          50
+        ],
+        [
+          "general electric",
+          92.85714285714286,
+          72.22222222222221
+        ],
+        [
+          "raytheon",
+          0.904977375565611,
+          66.66666666666666
+        ],
+        [
+          "blue book",
+          97.92746113989638,
+          62.37623762376238
+        ],
+        [
+          "yellow book",
+          93.33333333333333,
+          90.32258064516128
+        ]
+      ]
+    }
+  ],
+  "avgPrecision": "65.31",
+  "medianPrecision": "94.12",
+  "modePrecision": "100",
+  "avgRecall": "72.43",
+  "medianRecall": "77.78",
+  "modeRecall": "75",
+  "score": "137.74"
+}
