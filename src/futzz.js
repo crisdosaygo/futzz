@@ -22,6 +22,7 @@ const MINIMA_O_ADD_LENGTH = 3;
 const COUNT_ALL = CONFIG.countAll;
 const PRUNE = CONFIG.prune;
 const EXTEND = CONFIG.extend;
+const USE_Q_INDEX = CONFIG.useQ;
 const MIN_ADD_ALL_LENGTH = CONFIG.minAddAllLength || 1;
 const MAX_WORD_LENGTH_1 = CONFIG.maxWordLength || Infinity;
 const MAIN_FACTOR = CONFIG.mainFactor;
@@ -98,16 +99,15 @@ export const State = {
 
     words = EXTEND ? `${words} ${words} ${words}` : words;
 
-    ({factors} = lz(words, dict, 'query', {
-      idempotent:true, 
-      addAllAsFactors: AAAF || opts.addAllAsFactors,
-      minAddLength: opts.minAddLength
-    }));
+    if ( USE_Q_INDEX ) { 
+      ({Factors} = index(words, 'query', {idempotent:true, addAllAsFactors: AAAF}));
+    }
+
+    ({factors} = lz(words, dict, 'query', {idempotent:true, addAllAsFactors: AAAF}));
 
     if ( Factors ) {
       factors.push(...Factors);
     }
-   
     if ( MAIN_FACTOR && mainFactor ) {
       factors.push(mainFactor);
     }
