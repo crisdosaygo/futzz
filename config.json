@@ -1,13 +1,13 @@
 {
-  "minIteration": 5,
-  "maxWordLength": 31,
-  "minAddAllLength": 3,
+  "minIteration": 3,
+  "maxWordLength": 58,
+  "minAddAllLength": 1,
   "mainFactor": true,
   "prune": true,
   "useQ": true,
-  "extend": true,
+  "extend": false,
   "countAll": true,
   "addAllAsFactors": false,
-  "addAllAsFactorsIntervention": true,
+  "addAllAsFactorsIntervention": false,
   "minCount": 1
 }
